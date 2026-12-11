@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>AcornMaps</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="banner">
+    <div id="guide" hidden>
+      <canvas id="turn-icon" width="44" height="44"></canvas>
+      <div id="guide-text"><div id="guide-dist"></div><div id="guide-instr"></div></div>
+    </div>
+    <div id="lanes" hidden></div>
+    <div id="title">AcornMaps</div>
+    <div id="sub">Starting…</div>
+  </header>
+  <canvas id="map" width="240" height="248"></canvas>
+
+  <section id="search" hidden>
+    <input id="q" type="text" placeholder="Place, business or address" autocomplete="off">
+    <ul id="results"></ul>
+  </section>
+
+  <section id="menu" hidden>
+    <div id="menu-head"></div>
+    <ul id="menu-list"></ul>
+  </section>
+
+  <section id="ask" hidden>
+    <div id="ask-label">Name this place</div>
+    <input id="ask-input" type="text" autocomplete="off" maxlength="40">
+  </section>
+
+  <section id="setup" hidden>
+    <img class="acorn" src="icons/acornmaps_112.png" alt="">
+    <div id="setup-title"></div>
+    <div id="setup-text"></div>
+    <div id="setup-bar" hidden><div id="setup-fill"></div></div>
+    <div id="setup-pin" hidden></div>
+  </section>
+
+  <section id="credits" hidden>
+    <div id="credits-body">
+      <div id="credits-doc" hidden>
+        <h1 id="doc-title"></h1>
+        <p id="doc-agreed" class="small"></p>
+        <p id="doc-text" class="pre"></p>
+      </div>
+      <div id="credits-main">
+      <h1>AcornMaps</h1>
+      <p class="version"></p>
+      <p>Offline maps and spoken directions for the Nokia 2780. By Acorn Apps.</p>
+
+      <h2>Map data</h2>
+      <p>© OpenStreetMap contributors. Available under the Open Database License (ODbL): openstreetmap.org/copyright</p>
+      <p id="credits-attr" class="small"></p>
+      <p>Addresses: U.S. Census Bureau TIGER/Line (public domain).</p>
+      <p id="credits-maps" class="small"></p>
+
+      <h2>Voice</h2>
+      <p>Spoken directions recorded with Piper text-to-speech (GPL-3.0; not included in the app), voice “ljspeech” (MIT licence), trained on the LJ Speech dataset (public domain).</p>
+      <p>Kentucky speed limits: Kentucky Transportation Cabinet (CC0). State boundaries: U.S. Census Bureau (public domain).</p>
+
+      <h2>Open source</h2>
+      <p>AcornMaps is free, open-source software (MIT licence). The code: github.com/grace-house-kids/acornmaps</p>
+
+      <h2>Ads</h2>
+      <p>AcornMaps is free and sometimes shows an ad from KaiAds when it opens. Never while you drive.</p>
+
+      <h2>Privacy</h2>
+      <p>Your location, searches and saved places stay on this phone. KaiAds may collect information about the phone and the ads you see; details below.</p>
+
+      <h2>Safety</h2>
+      <p class="small">LICENSEE USE OF THIS REAL TIME ROUTE GUIDANCE APPLICATION IS AT LICENSEE SOLE RISK. LOCATION DATA MAY NOT BE ACCURATE.</p>
+      <p class="small">Directions are only a guide. Obey road signs and laws and keep your eyes on the road.</p>
+
+      <h2>Terms of use and privacy</h2>
+      <p class="small">Options › Terms of use, and Options › Privacy.</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="speedbox" hidden>
+    <div id="limit"><div class="t">SPEED<br>LIMIT</div><div id="limit-n"></div></div>
+  </div>
+
+  <div id="road" hidden><span id="road-name"></span></div>
+
+  <div id="osm-attr">© OpenStreetMap</div>
+
+  <div id="toast" hidden></div>
+
+  <footer id="softkeys">
+    <span id="sk-left"></span>
+    <span id="sk-center"></span>
+    <span id="sk-right"></span>
+  </footer>
+
+  <script src="js/acorn_config.js"></script>
+  <script src="js/acorn_storage.js"></script>
+  <script src="js/acorn_terms.js"></script>
+  <script src="js/ads.js"></script>
+  <script src="js/engine/data.js"></script>
+  <script src="js/engine/route.js"></script>
+  <script src="js/engine/ch.js"></script>
+  <script src="js/engine/longroute.js"></script>
+  <script src="js/engine/map.js"></script>
+  <script src="js/engine/trip.js"></script>
+  <script src="js/engine/origin.js"></script>
+  <script src="js/engine/guidance.js"></script>
+  <script src="js/engine/voice.js"></script>
+  <script src="js/acorn_voice.js"></script>
+  <script src="js/engine/updater.js"></script>
+  <script src="js/engine/saved.js"></script>
+  <script src="js/engine/addresses.js"></script>
+  <script src="js/engine/pois.js"></script>
+  <script src="js/acorn.js"></script>
+</body>
+</html>

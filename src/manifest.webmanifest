@@ -1,0 +1,44 @@
+{
+  "name": "AcornMaps",
+  "short_name": "AcornMaps",
+  "description": "Offline maps and spoken turn-by-turn directions",
+  "id": "acornmaps",
+  "lang": "en-US",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "natural",
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "icons": [
+    { "src": "/icons/acornmaps_56.png", "type": "image/png", "sizes": "56x56" },
+    { "src": "/icons/acornmaps_112.png", "type": "image/png", "sizes": "112x112" }
+  ],
+  "b2g_features": {
+    "version": "3.0.0",
+    "origin": "acornmaps",
+    "focus_color": "#0a84ff",
+    "categories": [
+      "navigation"
+    ],
+    "developer": {
+      "name": "Acorn Apps",
+      "url": "https://github.com/grace-house-kids"
+    },
+    "permissions": {
+      "geolocation": {
+        "description": "Show where you are and follow your route"
+      },
+      "device-storage:sdcard": {
+        "access": "readwrite",
+        "description": "Keep the offline maps you download (AcornMaps/ on the SD card or phone)"
+      },
+      "audio-channel-notification": {
+        "description": "Speak directions over music"
+      },
+      "systemXHR": {
+        "description": "Download maps from GitHub over Wi-Fi"
+      }
+    }
+  }
+}
