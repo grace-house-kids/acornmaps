@@ -57,6 +57,13 @@ developer access (for example `appscmd install`), or through the KaiStore.
 - `test/voice_test.js`: every prompt the directions can produce has a recording.
 - `store/STORE-PLAN.md`: KaiStore rules and the submission checklist.
 
+## Publishing the code
+
+The public repository is github.com/grace-house-kids/acornmaps (MIT). `./publish.sh` refreshes the copy in
+`../acornmaps-public` (this folder + Navigator's engine files + build_voice.py, without the KaiAds SDK, build output,
+Piper work files or store planning notes), builds and tests it there; then commit and push from that folder. Commits use
+the GitHub noreply address (set in that repo's git config), not the Mac's name.
+
 ## Maps it downloads
 
 From the same GitHub releases as Navigator (github.com/grace-house-kids/navigator-maps): `pack-<state>` per state
